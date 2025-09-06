@@ -1,0 +1,5 @@
+<!-- This is a placeholder - replace with actual image -->
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="80" fill="#2196F3"/>
+  <path d="M70,60 L70,140 L130,100 Z" fill="white"/>
+</svg>

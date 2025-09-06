@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Tips - Feature Graphics Preview</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+        
+        .graphic-section {
+            margin-bottom: 50px;
+        }
+        
+        .graphic-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .graphic-description {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .feature-graphic {
+            width: 100%;
+            max-width: 1024px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+        
+        .specs {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .specs h3 {
+            margin-top: 0;
+            color: #333;
+        }
+        
+        .specs ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        
+        .specs li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .note {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .note h4 {
+            margin-top: 0;
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Daily Tips App - Feature Graphics</h1>
+        <p class="subtitle">Google Play Store Feature Graphics (1024x500 pixels)</p>
+        
+        <div class="graphic-section">
+            <h2 class="graphic-title">Version 1: Classic Design</h2>
+            <p class="graphic-description">
+                A clean, professional design with gradient background and decorative elements. 
+                Features the app title prominently with light bulb and star icons to represent ideas and excellence.
+            </p>
+            <img src="feature_graphic.png" alt="Daily Tips Feature Graphic - Classic" class="feature-graphic">
+        </div>
+        
+        <div class="graphic-section">
+            <h2 class="graphic-title">Version 2: Modern Design</h2>
+            <p class="graphic-description">
+                A contemporary design with blue-to-purple gradient, featuring key app benefits and modern geometric patterns. 
+                Includes feature highlights and an app icon mockup.
+            </p>
+            <img src="feature_graphic_modern.png" alt="Daily Tips Feature Graphic - Modern" class="feature-graphic">
+        </div>
+        
+        <div class="specs">
+            <h3>📋 Google Play Store Requirements</h3>
+            <ul>
+                <li><strong>Dimensions:</strong> 1024 x 500 pixels</li>
+                <li><strong>Format:</strong> PNG or JPEG</li>
+                <li><strong>File size:</strong> Maximum 15MB</li>
+                <li><strong>Content:</strong> Should showcase your app's key features</li>
+                <li><strong>Text:</strong> Should be readable at smaller sizes</li>
+                <li><strong>Quality:</strong> High resolution, professional appearance</li>
+            </ul>
+        </div>
+        
+        <div class="note">
+            <h4>💡 Usage Instructions</h4>
+            <p>
+                1. Choose the design version you prefer<br>
+                2. Upload to Google Play Console under "Store listing" → "Graphics" → "Feature graphic"<br>
+                3. The feature graphic appears at the top of your app's store listing<br>
+                4. Both versions meet Google Play Store requirements and are ready to use!
+            </p>
+        </div>
+        
+        <div class="note">
+            <h4>🎨 Customization</h4>
+            <p>
+                If you'd like to modify the graphics (colors, text, layout), you can edit the Python scripts:
+                <code>feature_graphic_generator.py</code> for the classic version or 
+                <code>modern_feature_graphic_generator.py</code> for the modern version.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
